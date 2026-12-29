@@ -24,7 +24,8 @@
         "awa-vr/Parameter-Renamer",
         "awa-vr/Animation-Property-Finder",
         "awa-vr/Savable-Presets-Creator",
-        "awa-vr/Sitting-Fix"
+        "awa-vr/Sitting-Fix",
+        "awa-vr/AnimationClipOrganizer"
     ],
     "packages": []
 }
